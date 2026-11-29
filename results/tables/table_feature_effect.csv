@@ -1,0 +1,4 @@
+Model,Strategy,Macro-F1 % (23),Macro-F1 % (all 42),Δ (23 - 42),Verdict (1 std rule),Min/run (23),Min/run (42)
+Random Forest,Normal duplication (paper),47.14 ± 0.08,46.82 ± 0.14,+0.32,23 features better,2.4,2.9
+XGBoost,Normal duplication (paper),53.98 ± 0.27,52.05 ± 0.39,+1.93,23 features better,3.0,2.5
+MLP,Normal duplication (paper),46.22 ± 1.73,43.57 ± 1.32,+2.64,23 features better,13.0,14.3

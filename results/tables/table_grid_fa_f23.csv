@@ -1,0 +1,4 @@
+,None,Normal duplication (paper),Class weights (soft),Class weights (full),SMOTE-NC
+MLP,18.95 ± 2.38,10.42 ± 0.89,37.58 ± 1.45,41.89 ± 0.61,28.60 ± 2.12
+Random Forest,-,18.08 ± 0.04,22.89 ± 0.05,-,26.54 ± 0.08
+XGBoost,-,13.14 ± 0.08,32.85 ± 0.39,-,27.02 ± 0.04

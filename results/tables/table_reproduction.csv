@@ -1,0 +1,5 @@
+Source,Features,Accuracy %,Weighted precision %,Weighted F1 %,Macro-F1 %
+Paper,all 42 features,82.25,80.37,80.22,-
+Ours (1 run),all 42 features,82.12,81.64,81.23,63.99
+Paper,23 selected features,84.24,83.60,82.85,-
+Ours (3 seeds),23 selected features,82.43 ± 0.16,82.93 ± 0.46,82.19 ± 0.21,66.95 ± 0.65
